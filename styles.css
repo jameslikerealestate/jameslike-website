@@ -53,7 +53,7 @@ p{margin:0 0 16px}
 
 /* stats */
 .stats{background:var(--ink);color:#fff}
-.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:28px;padding-top:52px;padding-bottom:52px}
+.stats .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:24px;padding-top:52px;padding-bottom:52px}
 .stat b{display:block;font-family:Archivo,sans-serif;font-weight:800;font-size:50px;line-height:1.1;color:var(--sun)}
 .stat span{color:#E5E7EB;font-size:16px}
 
